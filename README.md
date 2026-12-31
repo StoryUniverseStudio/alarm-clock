@@ -13,6 +13,14 @@ An adjustable plug-in clock radio with glowing digits for Blender, of the kind s
 
 ## Quick start
 
+The digits come from [Digit display](https://github.com/StoryUniverseStudio/digit-display), which the adjustable file links to. This gets everything, at the right versions:
+
+```
+git clone https://github.com/StoryUniverseStudio/asset-format
+git clone https://github.com/StoryUniverseStudio/alarm-clock
+python3 asset-format/asset_tool.py fetch alarm-clock
+```
+
 1. **For an adjustable one,** open `Alarm clock.blend`, or append the **Alarm clock** object to your scene. Select it and change the settings in its **Alarm clock** modifier.
 2. **For a common size,** use the settings under [Common sizes](#common-sizes).
 3. Replace the placeholder materials. **Digits**, **Unlit** and **Window** go with [LED display](https://github.com/StoryUniverseStudio/led-display), and the rest with [Plastic](https://github.com/StoryUniverseStudio/plastic).
@@ -21,7 +29,7 @@ The base sits on the floor, and the display faces the front.
 
 ![The display and tuning knob](images/close-up.jpg)
 
- Made and tested in Blender 5.3. Older versions haven't been tested.
+Made and tested in Blender 5.3. Older versions haven't been tested.
 
 ## Settings
 
@@ -87,5 +95,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** the digits now come from [Digit display](https://github.com/StoryUniverseStudio/digit-display), so that folder has to sit beside this one. The shape and settings are the same
 - **1.0.1:** the common sizes can now be built as finished shapes. The build stopped before, because the digits and printing are flat. The Blender file is the same
 - **1.0.0:** first version

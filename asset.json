@@ -4,13 +4,14 @@
   "name": "alarm-clock",
   "title": "Alarm clock",
   "description": "An adjustable plug-in clock radio with glowing digits for Blender, of the kind sold from the 1980s to the 2000s.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/alarm-clock",
   "tags": ["1980s", "1990s", "2000s", "alarm", "bedroom", "clock", "dorm", "electronics", "modern", "radio"],
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
+  "dependencies": {"open": {"StoryUniverseStudio/digit-display": "1.0.0"}},
   "presets": [
     {"id": "clock-radio", "name": "Clock radio", "offer": {"kind": "node_group", "name": "Alarm clock"}, "settings": {}, "open": true},
     {
