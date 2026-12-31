@@ -4,7 +4,7 @@
   "name": "alarm-clock",
   "title": "Alarm clock",
   "description": "An adjustable plug-in clock radio with glowing digits for Blender, of the kind sold from the 1980s to the 2000s.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/alarm-clock",

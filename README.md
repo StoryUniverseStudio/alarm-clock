@@ -95,6 +95,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.1:** at Background, flat faces now look flat, instead of catching the light as if they were curved. Hero and Standard are the same as before
 - **1.1.0:** the digits now come from [Digit display](https://github.com/StoryUniverseStudio/digit-display), so that folder has to sit beside this one. The shape and settings are the same
 - **1.0.1:** the common sizes can now be built as finished shapes. The build stopped before, because the digits and printing are flat. The Blender file is the same
 - **1.0.0:** first version
