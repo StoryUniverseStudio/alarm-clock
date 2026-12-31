@@ -35,6 +35,7 @@ piece.update_tag()
 
 - **The volume wheel sticks out** 4 mm past Width on the right, and the snooze bar 3 mm above Height.
 - **The front leans by moving points back,** at the end of the node group. Pieces made with `box` in front of the middle would be shaded wrongly, so use `plate` there.
+- **The digits, lights and printing are flat,** so each preset has `"open": true`. Everything else is closed. Check that yourself after a change, because the build no longer does.
 - **With 24 hour on, the PM light stays off.**
 
 ## Change it

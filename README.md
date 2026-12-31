@@ -87,4 +87,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.1:** the common sizes can now be built as finished shapes. The build stopped before, because the digits and printing are flat. The Blender file is the same
 - **1.0.0:** first version

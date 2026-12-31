@@ -4,7 +4,7 @@
   "name": "alarm-clock",
   "title": "Alarm clock",
   "description": "An adjustable plug-in clock radio with glowing digits for Blender, of the kind sold from the 1980s to the 2000s.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/alarm-clock",
@@ -12,18 +12,20 @@
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
   "presets": [
-    {"id": "clock-radio", "name": "Clock radio", "offer": {"kind": "node_group", "name": "Alarm clock"}, "settings": {}},
+    {"id": "clock-radio", "name": "Clock radio", "offer": {"kind": "node_group", "name": "Alarm clock"}, "settings": {}, "open": true},
     {
       "id": "large-clock-radio",
       "name": "Large clock radio",
       "offer": {"kind": "node_group", "name": "Alarm clock"},
-      "settings": {"Width": 0.23, "Digit height": 0.03, "Seed": 2}
+      "settings": {"Width": 0.23, "Digit height": 0.03, "Seed": 2},
+      "open": true
     },
     {
       "id": "small-alarm-clock",
       "name": "Small alarm clock",
       "offer": {"kind": "node_group", "name": "Alarm clock"},
-      "settings": {"Width": 0.15, "Depth": 0.09, "Height": 0.06, "Radio": false, "Seed": 3}
+      "settings": {"Width": 0.15, "Depth": 0.09, "Height": 0.06, "Radio": false, "Seed": 3},
+      "open": true
     }
   ],
   "movement": [{"offer": {"kind": "node_group", "name": "Alarm clock"}, "setting": "Dial", "kind": "turn"}],
