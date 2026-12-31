@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
+  "schema": 1,
+  "name": "alarm-clock",
+  "title": "Alarm clock",
+  "description": "An adjustable plug-in clock radio with glowing digits for Blender, of the kind sold from the 1980s to the 2000s.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/alarm-clock",
+  "tags": ["1980s", "1990s", "2000s", "alarm", "bedroom", "clock", "dorm", "electronics", "modern", "radio"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "presets": [
+    {"id": "clock-radio", "name": "Clock radio", "offer": {"kind": "node_group", "name": "Alarm clock"}, "settings": {}},
+    {
+      "id": "large-clock-radio",
+      "name": "Large clock radio",
+      "offer": {"kind": "node_group", "name": "Alarm clock"},
+      "settings": {"Width": 0.23, "Digit height": 0.03, "Seed": 2}
+    },
+    {
+      "id": "small-alarm-clock",
+      "name": "Small alarm clock",
+      "offer": {"kind": "node_group", "name": "Alarm clock"},
+      "settings": {"Width": 0.15, "Depth": 0.09, "Height": 0.06, "Radio": false, "Seed": 3}
+    }
+  ],
+  "movement": [{"offer": {"kind": "node_group", "name": "Alarm clock"}, "setting": "Dial", "kind": "turn"}],
+  "interface": {
+    "offers": [
+      {
+        "name": "Alarm clock",
+        "kind": "node_group",
+        "file": "Alarm clock.blend",
+        "settings": [
+          {
+            "name": "Hour",
+            "type": "integer",
+            "default": 7,
+            "min": 0,
+            "max": 23,
+            "description": "From 0 to 23, so 13 shows 1 with the PM light on"
+          },
+          {"name": "Minute", "type": "integer", "default": 0, "min": 0, "max": 59},
+          {"name": "24 hour", "type": "boolean", "default": false, "description": "Shows 13:00 instead of 1:00 with the PM light"},
+          {"name": "Alarm light", "type": "boolean", "default": true},
+          {"name": "Display on", "type": "boolean", "default": true},
+          {"name": "Width", "type": "number", "unit": "m", "default": 0.2, "min": 0.13, "max": 0.3},
+          {"name": "Depth", "type": "number", "unit": "m", "default": 0.13, "min": 0.08, "max": 0.2},
+          {"name": "Height", "type": "number", "unit": "m", "default": 0.07, "min": 0.045, "max": 0.12},
+          {
+            "name": "Digit height",
+            "type": "number",
+            "unit": "m",
+            "default": 0.023,
+            "min": 0.01,
+            "max": 0.06,
+            "description": "Made smaller if the window is too small for it"
+          },
+          {
+            "name": "Lean",
+            "type": "number",
+            "unit": "rad",
+            "default": 0.17,
+            "min": 0.0,
+            "max": 0.5,
+            "description": "How far the front tilts back"
+          },
+          {"name": "Radio", "type": "boolean", "default": true, "description": "Tuning knob, volume wheel and speaker slots"},
+          {
+            "name": "Dial",
+            "type": "number",
+            "unit": "factor",
+            "default": 0.45,
+            "min": 0.0,
+            "max": 1.0,
+            "description": "Where the tuning knob is turned to"
+          },
+          {"name": "Labels", "type": "boolean", "default": true},
+          {"name": "Seed", "type": "integer", "default": 1, "min": 0, "max": 100000},
+          {"name": "Edge wear", "type": "number", "unit": "factor", "default": 0.3, "min": 0.0, "max": 1.0},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          }
+        ],
+        "slots": ["Case", "Buttons", "Trim", "Window", "Digits", "Unlit", "Print", "Button print", "Window print"],
+        "attributes": ["UVMap", "wear"]
+      },
+      {"name": "Alarm clock", "kind": "object", "file": "Alarm clock.blend"}
+    ]
+  }
+}
